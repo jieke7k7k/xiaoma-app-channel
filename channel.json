@@ -9,11 +9,11 @@
     }
   ],
   "latest": {
-    "versionName": "2.16.1",
-    "versionCode": 2055,
-    "notes": "2.16.1：按三轮全面检查的 66 项清单统一修了一遍（崩溃与数据错乱、通知链路、逻辑不一致、性能与资源、体验与文案、测试修复）；页面停留跨午夜不再重算今天是第几周；设置页数据加载失败时不再把原始报错抛给界面。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.16.1/xiaoma-timetable-2.16.1-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.16.1"
+    "versionName": "2.16.2",
+    "versionCode": 2056,
+    "notes": "2.16.2：按第二轮全面检查的 81 项清单修了其中 80 项（崩溃与数据错乱、通知链路、逻辑不一致、性能与资源、体验与文案、Android 原生与构建）；导入课表时“单周 1-15周”不再被漏掉；桌面小组件大字号不再裁切、选择器里能看到示例预览；应用不再参与系统云备份。常驻通知并发控制（B2）机制未定，本版暂不改。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.16.2/xiaoma-timetable-2.16.2-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.16.2"
   },
   "schema": 1
 }
