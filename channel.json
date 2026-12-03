@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.17.0",
-    "versionCode": 2057,
-    "notes": "2.17.0：无 VPN 更新（检查更新与下载自动切备用线路）；新建课表流程重做；PDF 导入通用修复（非浙师大课表解析、45 分钟通用默认作息）；常驻通知改单飞合并串行队列；锁屏常驻通知不再折叠（仍不响铃不震动）。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.17.0/xiaoma-timetable-2.17.0-arm64.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.17.0/xiaoma-timetable-2.17.0-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.17.0"
+    "versionName": "2.18.0",
+    "versionCode": 2058,
+    "notes": "2.18.0：周视图行数自适应（按最晚有课节次收起尾部空行）；新建学期开学日按季节默认预填（秋季 9 月 1 日、春季 3 月 1 日），不再弹确认弹窗；导入新建学期总周数自动算；导入作息一致时同步午间/晚间带子时间；同名周数弹窗显示真实周次分段。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.18.0/xiaoma-timetable-2.18.0-arm64.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.18.0/xiaoma-timetable-2.18.0-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.18.0"
   },
   "schema": 1
 }
