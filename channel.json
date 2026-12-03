@@ -9,11 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.16.2",
-    "versionCode": 2056,
-    "notes": "2.16.2：按第二轮全面检查的 81 项清单修了其中 80 项（崩溃与数据错乱、通知链路、逻辑不一致、性能与资源、体验与文案、Android 原生与构建）；导入课表时“单周 1-15周”不再被漏掉；桌面小组件大字号不再裁切、选择器里能看到示例预览；应用不再参与系统云备份。常驻通知并发控制（B2）机制未定，本版暂不改。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.16.2/xiaoma-timetable-2.16.2-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.16.2"
+    "versionName": "2.17.0",
+    "versionCode": 2057,
+    "notes": "2.17.0：无 VPN 更新（检查更新与下载自动切备用线路）；新建课表流程重做；PDF 导入通用修复（非浙师大课表解析、45 分钟通用默认作息）；常驻通知改单飞合并串行队列；锁屏常驻通知不再折叠（仍不响铃不震动）。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.17.0/xiaoma-timetable-2.17.0-arm64.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.17.0/xiaoma-timetable-2.17.0-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.17.0"
   },
   "schema": 1
 }
