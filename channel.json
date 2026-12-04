@@ -11,7 +11,7 @@
   "latest": {
     "versionName": "2.18.2",
     "versionCode": 2060,
-    "notes": "2.18.2：大连海洋大学作息预设 9–12 节时间纠错（第 9 节改为 16:05–16:50，晚间 10–12 节改为 18:30–19:15 / 19:20–20:05 / 20:10–20:55，晚自习 18:30–21:00；时间来源是吴浩铭本人确认）。学校库改了只影响以后导入，已存的《Whm》作息要重新导入一次才会变。",
+    "notes": "2.18.2：大连海洋大学作息预设 9–12 节时间纠错（第 9 节改为 16:05–16:50，晚间 10–12 节改为 18:30–19:15 / 19:20–20:05 / 20:10–20:55，晚自习 18:30–21:00）。",
     "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.18.2/xiaoma-timetable-2.18.2-arm64.apk",
     "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.18.2/xiaoma-timetable-2.18.2-arm64.apk",
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.18.2"
