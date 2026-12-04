@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.18.1",
-    "versionCode": 2059,
-    "notes": "2.18.1：修 14 行幽灵课（网页导入的「实践课程」备注行不再被当成课，周视图恢复 12 行）；一格三门课按「课名⊙N周」拆开，老师与教室也抓出来了；同名周数弹窗换主次，「保持不变」做主按钮；总周数每次导入都按课表重算。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.18.1/xiaoma-timetable-2.18.1-arm64.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.18.1/xiaoma-timetable-2.18.1-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.18.1"
+    "versionName": "2.18.2",
+    "versionCode": 2060,
+    "notes": "2.18.2：大连海洋大学作息预设 9–12 节时间纠错（第 9 节改为 16:05–16:50，晚间 10–12 节改为 18:30–19:15 / 19:20–20:05 / 20:10–20:55，晚自习 18:30–21:00；时间来源是吴浩铭本人确认）。学校库改了只影响以后导入，已存的《Whm》作息要重新导入一次才会变。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.18.2/xiaoma-timetable-2.18.2-arm64.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.18.2/xiaoma-timetable-2.18.2-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.18.2"
   },
   "schema": 1
 }
