@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.19.0",
-    "versionCode": 2062,
-    "notes": "2.19.0：一个课表一个作息——不同课表的作息时间各自保存、互不干扰；导入课表时按上课时间推算节次，显式节次优先；修复导入到其他学期时作息可能写错的问题。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.19.0/xiaoma-timetable-2.19.0-arm64.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.19.0/xiaoma-timetable-2.19.0-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.19.0"
+    "versionName": "2.20.0",
+    "versionCode": 2063,
+    "notes": "2.20.0：作息时间页支持左滑删节，后面的节次自动往前顺一位；默认作息改回浙师大 13 节；设置里新增「管理各课表作息」，可统一管理各课表作息、套用。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.20.0/xiaoma-timetable-2.20.0-arm64.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.20.0/xiaoma-timetable-2.20.0-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.20.0"
   },
   "schema": 1
 }
