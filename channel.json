@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.21.0",
-    "versionCode": 2064,
-    "notes": "2.21.0：设置里「管理各课表作息」新增「恢复默认」，单个课表一键恢复浙师大默认作息；恢复前会列出哪些课程按时间映回正确节次、哪些保持原节次；修复删除某一节后晚上课程节次错位的问题。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.21.0/xiaoma-timetable-2.21.0-arm64.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.21.0/xiaoma-timetable-2.21.0-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.21.0"
+    "versionName": "2.22.0",
+    "versionCode": 2065,
+    "notes": "2.22.0：作息页改一节时间后，同段后面的节确认后自动顺延，弹窗先列出将顺延的节次；每节时长和间隔不变，跨午间、晚间带子不受影响。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.22.0/xiaoma-timetable-2.22.0-arm64.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.22.0/xiaoma-timetable-2.22.0-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.22.0"
   },
   "schema": 1
 }
