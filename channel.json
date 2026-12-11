@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.22.1",
-    "versionCode": 2066,
-    "notes": "2.22.1：浙师大默认作息由 13 节修正为 14 节（第 11 节 18:45–19:25，新增第 14 节 21:20–22:00）；本次只改默认作息表，不动任何已存作息。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.22.1/xiaoma-timetable-2.22.1-arm64.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.22.1/xiaoma-timetable-2.22.1-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.22.1"
+    "versionName": "2.23.0",
+    "versionCode": 2067,
+    "notes": "2.23.0：桌面小部件改为玻璃质感，浅色/深色跟随系统；无其他改动。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.23.0/xiaoma-timetable-2.23.0-arm64.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.23.0/xiaoma-timetable-2.23.0-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.23.0"
   },
   "schema": 1
 }
