@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.23.0",
-    "versionCode": 2067,
-    "notes": "2.23.0：桌面小部件改为玻璃质感，浅色/深色跟随系统；无其他改动。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.23.0/xiaoma-timetable-2.23.0-arm64.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.23.0/xiaoma-timetable-2.23.0-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.23.0"
+    "versionName": "2.24.0",
+    "versionCode": 2068,
+    "notes": "2.24.0：桌面小部件新增样式预设（原版 / 玻璃淡 / 玻璃中 / 玻璃浓），默认原版，可在小部件设置页切换并预览。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.24.0/xiaoma-timetable-2.24.0-arm64.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.24.0/xiaoma-timetable-2.24.0-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.24.0"
   },
   "schema": 1
 }
