@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.26.0",
-    "versionCode": 2073,
-    "notes": "2.26.0：小部件磨砂四档差距拉开，一眼可分；小部件设置页栅格化重排；新增一键添加到桌面。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.0/xiaoma-timetable-2.26.0-arm64.apk",
-    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.0/xiaoma-timetable-2.26.0-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.26.0"
+    "versionName": "2.26.1",
+    "versionCode": 2074,
+    "notes": "2.26.1：修复一键添加小部件在部分系统上不弹窗的问题，增加权限开启引导；修复桌面小部件玻璃档位切换延迟，切换即时生效。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.1/xiaoma-timetable-2.26.1-arm64.apk",
+    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.1/xiaoma-timetable-2.26.1-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.26.1"
   },
   "schema": 1
 }
