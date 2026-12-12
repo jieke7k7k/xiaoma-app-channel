@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.26.1",
-    "versionCode": 2074,
-    "notes": "2.26.1：修复一键添加小部件在部分系统上不弹窗的问题，增加权限开启引导；修复桌面小部件玻璃档位切换延迟，切换即时生效。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.1/xiaoma-timetable-2.26.1-arm64.apk",
-    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.1/xiaoma-timetable-2.26.1-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.26.1"
+    "versionName": "2.26.2",
+    "versionCode": 2075,
+    "notes": "2.26.2：修复桌面小部件载入失败；修复去开启权限按钮无反应。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.2/xiaoma-timetable-2.26.2-arm64.apk",
+    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.2/xiaoma-timetable-2.26.2-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.26.2"
   },
   "schema": 1
 }
