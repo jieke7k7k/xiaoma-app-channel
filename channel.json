@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.25.0",
-    "versionCode": 2071,
-    "notes": "2.25.0：桌面小部件玻璃样式改柔光玻璃质感，去掉上一版的棋盘格噪点；新增「磨砂」调节（关闭/轻/中/强，默认中），在小部件样式设置里可随时调整或关闭，预览同步。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.25.0/xiaoma-timetable-2.25.0-arm64.apk",
-    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.25.0/xiaoma-timetable-2.25.0-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.25.0"
+    "versionName": "2.25.1",
+    "versionCode": 2072,
+    "notes": "2.25.1：修复桌面小部件玻璃/磨砂档位切换延迟很久的问题，切换即时生效；周视图午间、晚间分隔带改为圆角样式。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.25.1/xiaoma-timetable-2.25.1-arm64.apk",
+    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.25.1/xiaoma-timetable-2.25.1-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.25.1"
   },
   "schema": 1
 }
