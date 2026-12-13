@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.26.3",
-    "versionCode": 2076,
-    "notes": "2.26.3：小部件文字阴影加深，玻璃浓加磨砂强时文字更清楚。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.3/xiaoma-timetable-2.26.3-arm64.apk",
-    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.3/xiaoma-timetable-2.26.3-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.26.3"
+    "versionName": "2.26.4",
+    "versionCode": 2077,
+    "notes": "2.26.4：小部件次要文字颜色压深，玻璃档位下更清楚。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.4/xiaoma-timetable-2.26.4-arm64.apk",
+    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.4/xiaoma-timetable-2.26.4-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.26.4"
   },
   "schema": 1
 }
