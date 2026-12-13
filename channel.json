@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.26.4",
-    "versionCode": 2077,
-    "notes": "2.26.4：小部件次要文字颜色压深，玻璃档位下更清楚。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.4/xiaoma-timetable-2.26.4-arm64.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.4/xiaoma-timetable-2.26.4-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.26.4"
+    "versionName": "2.26.5",
+    "versionCode": 2078,
+    "notes": "2.26.5：周视图午间、晚间分隔带左侧补齐圆角。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.5/xiaoma-timetable-2.26.5-arm64.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.5/xiaoma-timetable-2.26.5-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.26.5"
   },
   "schema": 1
 }
