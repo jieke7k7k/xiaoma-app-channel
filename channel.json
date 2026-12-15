@@ -9,12 +9,12 @@
     }
   ],
   "latest": {
-    "versionName": "2.26.5",
-    "versionCode": 2078,
-    "notes": "2.26.5：周视图午间、晚间分隔带左侧补齐圆角。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.5/xiaoma-timetable-2.26.5-arm64.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.26.5/xiaoma-timetable-2.26.5-arm64.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.26.5"
+    "versionName": "2.27.0",
+    "versionCode": 2079,
+    "notes": "2.27.0：桌面小部件深浅模式新增三档，跟随系统、固定浅色、固定深色。",
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/download/v2.27.0/xiaoma-timetable-2.27.0-arm64.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/xiaoma-timetable/releases/download/v2.27.0/xiaoma-timetable-2.27.0-arm64.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "schema": 1
 }
