@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "1.3.8",
-    "versionCode": 17,
-    "notes": "息屏先滑开无密码锁屏再打开钉钉，亮屏保持60秒，让极速打卡能触发。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-1.3.8.apk",
-    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/download/tempo-v1.3.8/tempo-1.3.8.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v1.3.8"
+    "versionName": "1.3.9",
+    "versionCode": 18,
+    "notes": "存锁屏密码自动解锁：设置区存好密码、开无障碍服务，到点自动解锁打开钉钉，输错即停，60 秒后自动回锁。图案锁不支持。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-1.3.9.apk",
+    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/download/tempo-v1.3.9/tempo-1.3.9.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v1.3.9"
   },
   "schema": 1
 }
