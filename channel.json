@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "1.3.5",
-    "versionCode": 14,
-    "notes": "滚动性能优化，快速滑动更跟手；平板二版左卡改秒级时钟，中卡大字主视觉排版。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-1.3.5.apk",
-    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/download/tempo-v1.3.5/tempo-1.3.5.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v1.3.5"
+    "versionName": "1.3.6",
+    "versionCode": 15,
+    "notes": "下载多线路并行竞速，不再长时间卡 0%；平板二版左卡刻度表盘圆环时钟，只显示现在时间；中卡星期圆点防溢出。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-1.3.6.apk",
+    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/download/tempo-v1.3.6/tempo-1.3.6.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v1.3.6"
   },
   "schema": 1
 }
