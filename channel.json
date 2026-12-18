@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "1.3.13",
-    "versionCode": 22,
-    "notes": "自动解锁先上滑拉出 PIN 页再输密码；诊断日志节点明细记全，方便定位锁屏结构。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-1.3.13.apk",
-    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/download/tempo-v1.3.13/tempo-1.3.13.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v1.3.13"
+    "versionName": "1.3.14",
+    "versionCode": 23,
+    "notes": "自动解锁时中转页退到锁屏后面，让输密码键盘真正露出来；日志加窗口层级。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-1.3.14.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-1.3.14.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v1.3.14"
   },
   "schema": 1
 }
