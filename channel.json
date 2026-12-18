@@ -20,9 +20,9 @@
     "versionName": "1.3.0",
     "versionCode": 9,
     "notes": "1.3.0：新增检查更新，设置里可手动检查，每天自动检查一次，有新版通知提醒。",
-    "downloadUrl": "https://gitee.com/jieke7k7k/tempo/releases/download/v1.3.0/tempo-1.3.0.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/releases/download/v1.3.0/tempo-1.3.0.apk",
-    "releaseUrl": "https://gitee.com/jieke7k7k/tempo/releases"
+    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/download/tempo-v1.3.0/tempo-1.3.0.apk",
+    "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/download/tempo-v1.3.0/tempo-1.3.0.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v1.3.0"
   },
   "schema": 1
 }
