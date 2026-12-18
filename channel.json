@@ -20,7 +20,7 @@
     "versionName": "1.3.3",
     "versionCode": 12,
     "notes": "精简权限页（必需三项、可选折叠）；诊断日志可复制可导出。",
-    "downloadUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/download/tempo-v1.3.3/tempo-1.3.3.apk",
+    "downloadUrl": "https://cdn.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-1.3.3.apk",
     "downloadUrlCn": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/download/tempo-v1.3.3/tempo-1.3.3.apk",
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v1.3.3"
   },
