@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "3.0.0",
-    "versionCode": 24,
-    "notes": "Tempo 3.0 个人时间中枢：今日时间线、倒数日预填期末五门、截止分级提醒、备忘提醒、课表联动、作息时段、自定义打开软件或网址、内置网页自动化、新图标。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.0.0.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.0.0.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.0.0"
+    "versionName": "3.0.1",
+    "versionCode": 25,
+    "notes": "Tempo 3.0.1 图标定版去折角日历版，其余与 3.0.0 一致：今日时间线、倒数日、截止提醒、备忘提醒、课表联动、作息时段、自定义动作、内置网页自动化。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.0.1.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.0.1.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.0.1"
   },
   "schema": 1
 }
