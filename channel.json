@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "3.2.0",
-    "versionCode": 28,
-    "notes": "Tempo 3.2.0 界面改造：三页签（今日、定时、我的），删小字解释，状态胶囊与大字主视觉，手势触觉与动效补齐，编辑改底部抽屉。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.2.0.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.2.0.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.2.0"
+    "versionName": "3.3.0",
+    "versionCode": 29,
+    "notes": "Tempo 3.3.0 屏幕时间详情：日/周/月/时段四视图，当天总览与应用排行，任意时段查各软件使用时长。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.3.0.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.3.0.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.3.0"
   },
   "schema": 1
 }
