@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "3.1.0",
-    "versionCode": 26,
-    "notes": "Tempo 3.1.0 新增屏幕使用时间记录：今日亮屏与解锁次数、前三应用、应用排行、按小时分布、近7/30天趋势与历史记录，数据只存本机。需开使用情况访问权限。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.1.0.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.1.0.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.1.0"
+    "versionName": "3.1.1",
+    "versionCode": 27,
+    "notes": "Tempo 3.1.1 修复图标裁切：日历标记缩小至安全区内，桌面不再裁掉装订环。含 3.1.0 屏幕使用时间记录。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.1.1.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.1.1.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.1.1"
   },
   "schema": 1
 }
