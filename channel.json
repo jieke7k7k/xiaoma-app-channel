@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "3.4.2",
-    "versionCode": 33,
-    "notes": "Tempo 3.4.2：今日头卡删定时管理行，整卡可点进定时管理；状态换右上角绿色运行中胶囊，异常黄色待处理。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.4.2.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.4.2.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.4.2"
+    "versionName": "3.5.0",
+    "versionCode": 34,
+    "notes": "Tempo 3.5.0：全软件视觉改造，统一栅格间距、视觉降噪、极简单色线性图标与细化图表、无衬线与等宽数字。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.5.0.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.5.0.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.5.0"
   },
   "schema": 1
 }
