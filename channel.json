@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "3.6.0",
-    "versionCode": 35,
-    "notes": "Tempo 3.6.0：A大卡片分区布局，数据页粉彩主卡与大行卡排行、我的页四宫格、全宽黑胶囊底栏，平板横屏适配；排行小于10分钟折叠；首启引导、编辑器选择器、删除撤销、状态诚实。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.6.0.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.6.0.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.6.0"
+    "versionName": "3.7.0",
+    "versionCode": 36,
+    "notes": "Tempo 3.7.0：玻璃感加卡片分区，柔光光晕、半透明磨砂卡、玻璃胶囊底栏；删说明小字。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.7.0.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.7.0.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.7.0"
   },
   "schema": 1
 }
