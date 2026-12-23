@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "3.8.1",
-    "versionCode": 39,
-    "notes": "Tempo 3.8.1：今日页权限提示不再遮挡卡片；时段选中框与柱子对齐；权限页新增 Shizuku 状态、授权入口与图文教程。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.8.1.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.8.1.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.8.1"
+    "versionName": "3.8.2",
+    "versionCode": 40,
+    "notes": "Tempo 3.8.2：屏幕时间抄录改为亮屏才抄、打开软件补抄，息屏不抄更省电，数据不丢。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.8.2.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.8.2.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.8.2"
   },
   "schema": 1
 }
