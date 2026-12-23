@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "3.7.1",
-    "versionCode": 37,
-    "notes": "Tempo 3.7.1：三页卡片对齐、切换更丝滑；时段按小时柱点选拖选，再点恢复全天，长按分钟精确。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.7.1.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.7.1.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.7.1"
+    "versionName": "3.8.0",
+    "versionCode": 38,
+    "notes": "Tempo 3.8.0：定时可开 WiFi 连上再执行并自动打开 WiFi；任务完成、失败、跳过都有通知和记录；今日头卡倒计时大字；时段选中对齐、滑动更顺，切换页签回主页。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.8.0.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.8.0.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.8.0"
   },
   "schema": 1
 }
