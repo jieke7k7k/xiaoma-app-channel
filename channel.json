@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "3.9.0",
-    "versionCode": 41,
-    "notes": "Tempo 3.9.0：新增小工具板块，录音机与通知记录；倒数日入口暂时隐藏；修复卡片按住泛色与编辑抽屉关闭卡顿。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.9.0.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.9.0.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.9.0"
+    "versionName": "3.9.1",
+    "versionCode": 42,
+    "notes": "Tempo 3.9.1：修复录音计时不走秒与开始停止按钮不明显；优化浅色对比、触控区域、剩余时间刷新与多处卡顿。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.9.1.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.9.1.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.9.1"
   },
   "schema": 1
 }
