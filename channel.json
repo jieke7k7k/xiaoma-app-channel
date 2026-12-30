@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "3.11.0",
-    "versionCode": 44,
-    "notes": "Tempo 3.11.0：录音机升级（来电暂停、通知控制、倍速与音质档），全软件文字对比度与滑动卡顿修复，小工具新增节点转换，本地生成 FlClash 配置。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.11.0.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.11.0.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.11.0"
+    "versionName": "3.12.0",
+    "versionCode": 45,
+    "notes": "Tempo 3.12.0：主页没安排时屏幕时间升中卡带24小时分布，接下来卡汇总安排；小工具改网格首页可排序置顶；通知记录可选具体日期、按联系人分类；切页动效更柔和。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.12.0.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.12.0.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.12.0"
   },
   "schema": 1
 }
