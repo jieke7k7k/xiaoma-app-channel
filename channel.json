@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "3.12.1",
-    "versionCode": 46,
-    "notes": "Tempo 3.12.1：界面对比度与点击热区优化，横屏布局与底栏间距调整，切页动效更柔和。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.12.1.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.12.1.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.12.1"
+    "versionName": "3.13.0",
+    "versionCode": 47,
+    "notes": "Tempo 3.13.0：实色界面与钴蓝选中态，悬浮栏与卡片更清爽；平板横屏侧栏双栏；动效弹簧与数字滚动优化。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.13.0.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.13.0.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.13.0"
   },
   "schema": 1
 }
