@@ -17,12 +17,12 @@
     "releaseUrl": "https://github.com/jieke7k7k/xiaoma-timetable/releases/tag/v2.27.0"
   },
   "tempo": {
-    "versionName": "3.13.1",
-    "versionCode": 48,
-    "notes": "Tempo 3.13.1：子页面顶栏合并为一层，返回去向与当前页名更清楚；根页面保留品牌标题。",
-    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.13.1.apk",
-    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.13.1.apk",
-    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.13.1"
+    "versionName": "3.14.0",
+    "versionCode": 49,
+    "notes": "Tempo 3.14.0：今日页下排新增应用排行前三，宽屏横跨两列或与接下来并排，竖屏上下排列；无数据时不占位。",
+    "downloadUrl": "https://fastly.jsdelivr.net/gh/jieke7k7k/xiaoma-app-channel@main/tempo/tempo-3.14.0.apk",
+    "downloadUrlCn": "https://gitee.com/jieke7k7k/tempo/raw/master/tempo-3.14.0.apk",
+    "releaseUrl": "https://github.com/jieke7k7k/xiaoma-app-channel/releases/tag/tempo-v3.14.0"
   },
   "schema": 1
 }
